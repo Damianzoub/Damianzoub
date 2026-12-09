@@ -1,5 +1,5 @@
 {
-  "goals": 6,
+  "goals": 7,
   "saves": 1,
   "shots": [
     {
@@ -50,10 +50,17 @@
       "dive": "centre",
       "goal": true,
       "ts": "2026-11-24T20:48:57+00:00"
+    },
+    {
+      "user": "Damianzoub",
+      "dir": "left",
+      "dive": "right",
+      "goal": true,
+      "ts": "2026-12-09T23:46:35+00:00"
     }
   ],
   "scorers": {
-    "Damianzoub": 4,
+    "Damianzoub": 5,
     "lvpakou": 2
   }
 }
